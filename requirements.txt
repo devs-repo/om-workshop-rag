@@ -1,0 +1,2 @@
+openai==3.49.0
+chromadb==1.5.9
